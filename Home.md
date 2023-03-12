@@ -19,8 +19,8 @@ Eg.
 `ControllerBinding.Button.LeftShoulder`
 `KeyboardBinding.Composite.WASD`
 ```cs
-ControllerBinding(string path, bool isAnalog = true)
-KeyboardBinding(string path, bool isAnalog = false)
+ControllerBinding ControllerBinding(string path, bool isAnalog = true)
+KeyboardBinding KeyboardBinding(string path, bool isAnalog = false)
 ```
 
 
