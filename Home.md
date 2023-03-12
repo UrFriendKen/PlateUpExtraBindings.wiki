@@ -1,4 +1,5 @@
 ### Registering New Action
+To be performed in `OnPostActivate(KitchenMods.Mod mod)`
 ```cs
 InputAction BindingsRegistry.AddButtonAction(string id, string displayName, Category category, bool allowRebind = true)
 InputAction BindingsRegistryAddValueAction(string id, string displayName, Category category)
